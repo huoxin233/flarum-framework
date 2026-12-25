@@ -131,3 +131,116 @@
     margin-top: 4px;
   }
 }
+
+.ExternalAssets-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.ExternalAssets-group {
+  margin-bottom: 18px;
+}
+
+.ExternalAssets-groupHeader {
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted-color);
+  margin-bottom: 8px;
+}
+
+.ExternalAssets-card {
+  background: var(--control-bg);
+  border-radius: var(--border-radius);
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ExternalAssets-cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.ExternalAssets-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.ExternalAssets-type {
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+.ExternalAssets-defaultPreview {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted-color);
+  font-size: 12px;
+  min-width: 0;
+
+  > span:first-child {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  > .helpText {
+    margin: 0;
+    flex-shrink: 0;
+  }
+}
+
+.ExternalAssets-defaultList {
+  margin: 0;
+  padding-inline-start: 18px;
+  color: var(--muted-color);
+  font-size: 12px;
+  word-break: break-all;
+}
+
+.ExternalAssets-sourceRow,
+.ExternalAssets-mirrorRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+
+  .FormControl {
+    flex: 1 1 220px;
+    min-width: 0;
+  }
+}
+
+.ExternalAssets-sri {
+  flex: 0 1 240px !important;
+}
+
+.ExternalAssets-rowActions,
+.ExternalAssets-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.ExternalAssets-summary {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  word-break: break-all;
+
+  > li + li {
+    margin-top: 4px;
+  }
+}
